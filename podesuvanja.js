@@ -17,7 +17,7 @@ const PODESUVANJA = {
 
   // ★ ВАЖНО: клучот од web3forms.com (види README.md, чекор 1).
   //   Без него порачките НЕМА да ти стигнуваат на мејл.
-  web3formsKluc: "ВНЕСИ-ГО-КЛУЧОТ-ТУКА",
+  web3formsKluc: "d2e84f5d-5048-4879-a432-e10e36762b66",
 
   // Валута што се пишува после цената
   valuta: "ден.",
@@ -51,7 +51,7 @@ const PODESUVANJA = {
   // Контакт. Што е празно (""), не се прикажува на сајтот.
   telefon: "",
   email: "",
-  instagram: "",   // пр. "vintage.kosh" или цел линк
+  instagram: "od2raka",   // пр. "vintage.kosh" или цел линк
   facebook: "",    // пр. "vintagekosh" или цел линк
 
   // Продадените предмети да стојат на сајтот со печат „Продадено“?
