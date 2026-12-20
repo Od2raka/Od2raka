@@ -58,7 +58,7 @@ const PRODUKTI = [
     pesna: "Black night",
     dodadeno: "2026-12-08",
     nedela: true,
-    prodadeno: false,
+    prodadeno: true,
   },
 
   {
