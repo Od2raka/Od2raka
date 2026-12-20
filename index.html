@@ -635,6 +635,14 @@ cursor: pointer; opacity: .6; transition: .2s; }
     .iris::before { width: 160%; height: 160%; }
     .efekt-kniga .pol { transform: rotate(-2deg); }
   }
+   .detali-telo { grid-template-columns: minmax(0, 1fr); }
+  @media (min-width: 760px) {
+    .detali-telo { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); }
+  }
+  .galerija-kol { min-width: 0; }
+  .minijaturi { flex-wrap: wrap; padding-top: .5rem; }
+  .lupa-scena { grid-template: minmax(0, 1fr) / minmax(0, 1fr); }
+  .lupa-scena.zumirano { touch-action: auto; }
 </style>
 </head>
 <body>
