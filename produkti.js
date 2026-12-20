@@ -57,7 +57,7 @@ const PRODUKTI = [
     zvuk: "zvuk/deeppurple.mp3",
     pesna: "Black night",
     dodadeno: "2026-12-08",
-    nedela: true,
+    nedela: false,
     prodadeno: true,
   },
 
@@ -96,6 +96,7 @@ const PRODUKTI = [
     sliki: ["sliki/polaroid1.jpg", "sliki/polaroid2.jpg", "sliki/polaroid3.jpg", "sliki/polaroid4.jpg"],
     ocenka: { vrednost: 5, sostojba: 5, retkost: 5 },
     dodadeno: "2026-12-09",
+    nedela: true,   
     prodadeno: false,
   },
 
