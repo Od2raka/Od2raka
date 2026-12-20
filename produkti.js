@@ -47,11 +47,11 @@
 const PRODUKTI = [
 
   {
-    ime: "Џез стандарди — LP плоча",
-    cena: 900,
+    ime: "Deep purple — LP плоча",
+    cena: 600,
     kategorija: "Плочи",
     sostojba: "Многу добра",
-    opis: "LP плоча, 33 вртежи, издание од 1970-тите.\nОмотот има мали траги од времето, плочата е без гребнатини и свири чисто.",
+    opis: "Легендарниот четврти студиски албум на Deep Purple од 1970 година, во оригинално југословенско издание на Jugoton (во соработка со Harvest). \n Познат по класиците како „Child in Time“ и „Speed King“, овој винил е вистински колекционерски примерок. Обвивката има видливи знаци на употреба и старост на рабовите, но самата плоча е без гребаници и свири одлично.",
     sliki: ["sliki/ploca-dzez.svg", "sliki/ploca-dzez-zadna.svg", "sliki/ploca-dzez-etiketa.svg"],
     ocenka: { vrednost: 4, sostojba: 4, retkost: 3 },
     zvuk: "zvuk/nokjna-shetnja.mp3",
@@ -62,13 +62,13 @@ const PRODUKTI = [
   },
 
   {
-    ime: "Диско сингл, 45 вртежи",
-    cena: 450,
+    ime: "Srebrna krila - LP плоча",
+    cena: 400,
     kategorija: "Плочи",
     sostojba: "Добра",
-    opis: "Мала плоча со две песни, оригинално издание. Омотот е малку извиткан на аголот.",
+    opis: "Дебитантскиот албум на популарната југословенска поп-рок група Srebrna Krila, со престижниот печат „dijamantna“ (дијамантна плоча) за огромен тираж. \n Одличен додаток за сите љубители на екс-ЈУ музиката. Обвивката покажува знаци на старост, превиткувања по рабовите и лесен отпечаток од плочата, но самата плоча е без гребаници и свири одлично.",
     sliki: ["sliki/ploca-disko.svg", "sliki/ploca-disko-druga-strana.svg", "sliki/ploca-disko-odblisku.svg"],
-    ocenka: { vrednost: 3, sostojba: 3, retkost: 2 },
+    ocenka: { vrednost: 3, sostojba: 4, retkost: 3 },
     zvuk: "zvuk/disko-svetla.mp3",
     pesna: "Диско светла",
     dodadeno: "2026-12-10",
@@ -106,7 +106,7 @@ const PRODUKTI = [
     kategorija: "ЦД-а",
     sostojba: "Одлична",
     opis: "ВНЕСИ ТЕКСТ",
-    sliki: ["sliki/cd.svg", "sliki/cd-odblisku.svg", "sliki/cd-druga-strana.svg"],
+    sliki: ["sliki/senki1.jpg"],
     ocenka: { vrednost: 5, sostojba: 5, retkost: 5 },
     dodadeno: "2026-11-28",
     prodadeno: false,
@@ -178,7 +178,7 @@ const PRODUKTI = [
     kategorija: "Друго",
     sostojba: "Одлична",
     opis: "ВНЕСИ ТЕКСТ",
-    sliki: ["sliki/radio.svg", "sliki/radio-druga-strana.svg", "sliki/radio-odblisku.svg"],
+    sliki: ["sliki/sonydiscman1.jpg", "sliki/sonydiscman2.jpg", "sliki/sonydiscman3.jpg", "sliki/sonydiscman4.jpg", "sliki/sonydiscman5.jpg"],
     ocenka: { vrednost: 5, sostojba: 5, retkost: 5 },
     dodadeno: "2026-11-15",
     prodadeno: false,
@@ -208,17 +208,6 @@ const PRODUKTI = [
     prodadeno: false,
   },
 
-  {
-    ime: "Рачен машки кварцен часовник FOSSIL",
-    cena: 3500,
-    kategorija: "Часовници",
-    sostojba: "Многу добра",
-    opis: "Fossil Big Tic: часовник што живее\nХит од крајот на 90-тите, со класични стрелки над анимиран LCD бројчаник. Мат куќиште во сребрена боја, светлозелен цифер му даваат вистински Y2K изглед. Толку е баран што Fossil повторно го оживеа во ново издание.",
-    sliki: ["sliki/casovnik.svg", "sliki/casovnik-odblisku.svg", "sliki/casovnik-druga-strana.svg"],
-    ocenka: { vrednost: 5, sostojba: 4, retkost: 4 },
-    dodadeno: "2026-11-02",
-    prodadeno: false,
-  },
 
   {
     ime: "Guess M'ama non m'ama ѓердан",
@@ -226,7 +215,7 @@ const PRODUKTI = [
     kategorija: "Накит",
     sostojba: "Одлична",
     opis: "Guess ѓердан: мало срце со голем сјај\nНежно ланче во златна боја со кружен приврзок: прозирен камен во облик на срце, опкружен со венец од ситни блескави каменчиња. Натписот GUESS, вметнат во самото ланче, му дава препознатлив потпис. Должината се прилагодува со алките кај закопчувањето, па убаво стои и врз обична маица и со свечен фустан. Одличен подарок за некоја што сака суптилен накит.",
-    sliki: ["sliki/casovnik.svg", "sliki/casovnik-odblisku.svg", "sliki/casovnik-druga-strana.svg"],
+    sliki: ["sliki/guesslance1.jpg", "sliki/guesslance2.jpg"],
     ocenka: { vrednost: 3, sostojba: 5, retkost: 3 },
     dodadeno: "2026-11-02",
     prodadeno: false,
@@ -262,10 +251,36 @@ const PRODUKTI = [
     kategorija: "Накит",
     sostojba: "Одлична",
     opis: "Елегантно ланче од брендот Marlù во топла златна нијанса, изработено со сукан (плетен) синџир кој дава нежен сјај и текстура.\nКласичниот, но модерен изглед го прави лесно за носење самостојно како минималистички акцент или во слоеви со други ланчиња. Практичниот механизам со лизгач (слајдер) и продолжеток овозможува лесно прилагодување на должината според деколтето или комбинацијата, а на крајот се наоѓа препознатлив кружен привезок со лого Marlù.",
-    sliki: ["sliki/casovnik.svg", "sliki/casovnik-odblisku.svg", "sliki/casovnik-druga-strana.svg"],
+    sliki: ["sliki/marlulance1.jpg", "sliki/marlulance2.jpg"],
     ocenka: { vrednost: 5, sostojba: 5, retkost: 5 },
     dodadeno: "2026-11-02",
     prodadeno: false,
   },
 
+  {
+    ime: "Златна минималистична белезица",
+    cena: 1200,
+    kategorija: "Накит",
+    sostojba: "Одлична",
+    opis: "Елегантна, тенка крута белезица во златна боја со модерен, минималистички дизајн.\nСе одликува со практичен механизам на отворање (шарка) за лесно ставање и сигурно затворање. Белезицата е одличен додаток за секојдневни или посвечени комбинации, лесно се комбинира и со друг накит. На површината има ситни, речиси незабележливи траги од употреба, но е целосно функционална и во многу добра состојба.",
+    sliki: ["sliki/belezica1.jpg", "sliki/belezica2.jpg", "sliki/belezica3.jpg"],
+    ocenka: { vrednost: 3, sostojba: 5, retkost: 4 },
+    dodadeno: "2026-11-02",
+    prodadeno: false,
+  },
+
+  {
+    ime: "Брош со двојно срце",
+    cena: 1200,
+    kategorija: "Накит",
+    sostojba: "Одлична",
+    opis: "Нежен и елегантен брош во облик на две споени срца – поголемо светлорозево срце и помало срце украсено со ситни светкави камчиња во рамка со златна боја.\nСовршен мал детаљ за да освежите сако, кошула, палто или чанта. Задната страна е со класична, сигурна игла за закопчување, а брошот е во одлична состојба и целосно функционален.",
+    sliki: ["sliki/bros1.jpg", "sliki/bros2.jpg"],
+    ocenka: { vrednost: 3, sostojba: 5, retkost: 4 },
+    dodadeno: "2026-11-02",
+    prodadeno: false,
+  },
+
+
+  
 ];
