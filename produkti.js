@@ -84,7 +84,7 @@ const PRODUKTI = [
     sliki: ["sliki/topcon1.jpg", "sliki/topcon2.jpg", "sliki/topcon3.jpg", "sliki/topcon4.jpg", "sliki/topcon5.jpg", "sliki/topcon6.jpg", "sliki/topcon7.jpg"],
     ocenka: { vrednost: 5, sostojba: 5, retkost: 5 },
     dodadeno: "2026-12-09",
-    prodadeno: false,
+    prodadeno: true,
   },
 
   {
@@ -96,8 +96,7 @@ const PRODUKTI = [
     sliki: ["sliki/polaroid1.jpg", "sliki/polaroid2.jpg", "sliki/polaroid3.jpg", "sliki/polaroid4.jpg"],
     ocenka: { vrednost: 5, sostojba: 5, retkost: 5 },
     dodadeno: "2026-12-09",
-    nedela: true,   
-    prodadeno: false,
+    prodadeno: true,
   },
 
   
@@ -194,6 +193,7 @@ const PRODUKTI = [
     sliki: ["sliki/luch1.jpg", "sliki/luch2.jpg", "sliki/luch3.jpg"],
     ocenka: { vrednost: 5, sostojba: 5, retkost: 5 },
     dodadeno: "2026-11-02",
+    nedela: true,
     prodadeno: false,
   },
 
