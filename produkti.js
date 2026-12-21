@@ -72,7 +72,7 @@ const PRODUKTI = [
     zvuk: "zvuk/srebrnakrila.mp3",
     pesna: "Prva noć sa njom",
     dodadeno: "2026-12-10",
-    prodadeno: false,
+    prodadeno: true,
   },
 
   {
