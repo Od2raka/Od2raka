@@ -181,6 +181,7 @@ const PRODUKTI = [
     sliki: ["sliki/sonydiscman1.jpg", "sliki/sonydiscman2.jpg", "sliki/sonydiscman3.jpg", "sliki/sonydiscman4.jpg", "sliki/sonydiscman5.jpg"],
     ocenka: { vrednost: 5, sostojba: 5, retkost: 5 },
     dodadeno: "2026-11-15",
+    nedela: true,
     prodadeno: false,
   },
 
@@ -206,6 +207,7 @@ const PRODUKTI = [
     sliki: ["sliki/zarja1.jpg", "sliki/zarja2.jpg", "sliki/zarja3.jpg"],
     ocenka: { vrednost: 5, sostojba: 4, retkost: 5 },
     dodadeno: "2026-11-02",
+    nedela: true,
     prodadeno: false,
   },
 
@@ -219,6 +221,7 @@ const PRODUKTI = [
     sliki: ["sliki/guesslance1.jpg", "sliki/guesslance2.jpg"],
     ocenka: { vrednost: 3, sostojba: 5, retkost: 3 },
     dodadeno: "2026-11-02",
+    nedela: true,
     prodadeno: false,
   },
 
