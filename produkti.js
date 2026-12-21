@@ -56,7 +56,7 @@ const PRODUKTI = [
     ocenka: { vrednost: 4, sostojba: 4, retkost: 3 },
     zvuk: "zvuk/deeppurple.mp3",
     pesna: "Black night",
-    dodadeno: "2026-12-08",
+    dodadeno: "2026-12-19",
     nedela: false,
     prodadeno: true,
   },
@@ -180,8 +180,7 @@ const PRODUKTI = [
     opis: "Ретро преносен CD плеер од легендарната серија на Sony, идеален за слушање омилени компакт-дискови дома или во движење. \n Поседува излез за слушалки со контрола на јачина на звук, како и излез за лесно поврзување со надворешни звучници, појачало или куќен систем. ",
     sliki: ["sliki/sonydiscman1.jpg", "sliki/sonydiscman2.jpg", "sliki/sonydiscman3.jpg", "sliki/sonydiscman4.jpg", "sliki/sonydiscman5.jpg"],
     ocenka: { vrednost: 5, sostojba: 5, retkost: 5 },
-    dodadeno: "2026-11-15",
-    nedela: true,
+    dodadeno: "2026-12-21",
     prodadeno: false,
   },
 
@@ -206,8 +205,7 @@ const PRODUKTI = [
     opis: "Механизам на навивање, кожен ремен. Сервисиран пред продажба.\nЗаря на руски значи зора. Овој механички женски часовник е изработен во СССР, во фабриката за часовници во Пенза. Квадратното куќиште во сребрена боја, светлиот текстуриран бројчаник и стрелките во златна боја убаво се надополнуваат со црното ремче што потсетува на чипка. Се навива рачно, а трагите од времето се дел од неговиот шарм.",
     sliki: ["sliki/zarja1.jpg", "sliki/zarja2.jpg", "sliki/zarja3.jpg"],
     ocenka: { vrednost: 5, sostojba: 4, retkost: 5 },
-    dodadeno: "2026-11-02",
-    nedela: true,
+    dodadeno: "2026-12-21",
     prodadeno: false,
   },
 
@@ -220,8 +218,7 @@ const PRODUKTI = [
     opis: "Guess ѓердан: мало срце со голем сјај\nНежно ланче во златна боја со кружен приврзок: прозирен камен во облик на срце, опкружен со венец од ситни блескави каменчиња. Натписот GUESS, вметнат во самото ланче, му дава препознатлив потпис. Должината се прилагодува со алките кај закопчувањето, па убаво стои и врз обична маица и со свечен фустан. Одличен подарок за некоја што сака суптилен накит.",
     sliki: ["sliki/guesslance1.jpg", "sliki/guesslance2.jpg"],
     ocenka: { vrednost: 3, sostojba: 5, retkost: 3 },
-    dodadeno: "2026-11-02",
-    nedela: true,
+    dodadeno: "2026-12-21",
     prodadeno: false,
   },
 
