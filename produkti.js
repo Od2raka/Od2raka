@@ -282,6 +282,70 @@ const PRODUKTI = [
     prodadeno: false,
   },
 
-
+// ================================================================
+// {
+//    ime: "Canon V60Hi (8mm Hi8 PAL)",
+//    cena: 6000,
+//    kategorija: "Камери",
+//    sostojba: "Многу добра",
+//    opis: "Аналогна/Hi8 видеокамера од почетокот на 2000-тите (PAL стандард). \n Опремена е со зум објектив (22x оптички / до 800x дигитален зум), ротирачки селектор за режими и FlexiZone AF/AE систем. Погодна за ретро-колекции или дигитализација на стари касети",
+//    sliki: ["sliki/canon1.jpg", "sliki/canon2.jpg", "sliki/canon3.jpg", "sliki/canon4.jpg", "sliki/canon5.jpg", "sliki/canon6.jpg"],
+//    ocenka: { vrednost: 4, sostojba: 4, retkost: 4 },
+//    dodadeno: "2026-12-26",
+//    prodadeno: true,
+//  },
+//
+//
+  // {
+//    ime: "Concord 110 TEF (110 Film)",
+//    cena: 700,
+//    kategorija: "Камери",
+//    sostojba: "Одлична",
+//    opis: "Компактен ретро фотоапарат за касети од формат 110 со црно куќиште, вграден блиц , прекинувач ON, ознаки за 100/400 ASA и преклопен/лизгачки преклоп. \n Потекнува од 1980-те и има вистинска естетска вредност.",
+//    sliki: ["sliki/concord1.jpg", "sliki/concord2.jpg", "sliki/concord3.jpg", "sliki/concord4.jpg", "sliki/concord5.jpg"],
+//    ocenka: { vrednost: 4, sostojba: 5, retkost: 3 },
+//    dodadeno: "2026-12-26",
+//    prodadeno: true,
+//  },
+//
+  // {
+//    ime: "Киев-4 со објектив Јупитер-8М 53mm f/2",
+//    cena: 4000,
+//    kategorija: "Камери",
+//    sostojba: "Одлична",
+//    opis: "Класичен советски 35mm далномерен фотоапарат од серијата Киев \n Опремен со светлосилен стандарден објектив Јупитер-8М 53mm f/2. Ценет кај љубителите на аналогна фотографија поради металната изработка и карактеристичниот „винтиџ“ приказ на објективот.",
+//    sliki: ["sliki/kiev1.jpg", "sliki/kiev2.jpg", "sliki/kiev3.jpg","sliki/kiev4.jpg", "sliki/kiev5.jpg", "sliki/kiev7.jpg", "sliki/kiev8.jpg", "sliki/kiev9.jpg",],
+//    ocenka: { vrednost: 5, sostojba: 5, retkost: 4 },
+//    dodadeno: "2026-12-26",
+//    prodadeno: true,
+//  },
+//
+  // {
+//    ime: "Kodak 200",
+//    cena: 800,
+//    kategorija: "Камери",
+//    sostojba: "Одлична",
+//    opis: "Компактен винтиџ џебен фотоапарат Kodak 200. \n Дизајниран за едноставно и брзо фотографирање (point-and-shoot), идеален како автентичен ретро-детал од аналогната ера, за тематски декор или како додаток во колекција на џебни апарати.",
+//    sliki: ["sliki/kodak1.jpg", "sliki/kodak2.jpg", "sliki/kodak3.jpg", "sliki/kodak4.jpg"],
+//    ocenka: { vrednost: 4, sostojba: 5, retkost: 3 },
+//    dodadeno: "2026-12-26",
+//    prodadeno: true,
+//  },
+//
+//
+  // {
+//    ime: "Рачно резбана дрвена маска",
+//    cena: 3000,
+//    kategorija: "Друго",
+//    sostojba: "Добра",
+//    opis: "Декоративна резбана маска од темно дрво со светли контрастни површини и ситна точкоста орнаментика по круната, лицето и долниот дел. \n Уникатен декоративен/етно-арт сегмент. Добра целокупна структура, со мало поткршување на долниот раб.",
+//    sliki: ["sliki/maska1.jpg", "sliki/maska2.jpg", "sliki/maska3.jpg", "sliki/maska4.jpg", "sliki/maska5.jpg"],
+//    ocenka: { vrednost: 4, sostojba: 3, retkost: 4 },
+//    dodadeno: "2026-12-26",
+//    prodadeno: true,
+//  },
+//
+//
+// ================================================================
   
 ];
