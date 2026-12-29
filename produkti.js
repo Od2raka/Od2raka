@@ -547,7 +547,7 @@ const PRODUKTI = [
     sliki: ["sliki/nana1.jpg", "sliki/nana2.jpg"],
    ocenka: { vrednost:2 , sostojba:5 , retkost:3 },
     dodadeno: "2026-12-26",
-    prodadeno: false,
+    prodadeno: true,
   },
 
   {
