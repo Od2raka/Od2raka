@@ -194,7 +194,7 @@ const PRODUKTI = [
     ocenka: { vrednost: 5, sostojba: 5, retkost: 5 },
     dodadeno: "2026-12-21",
     nedela: true,
-    prodadeno: true,
+    prodadeno: false,
   },
 
    {
@@ -206,7 +206,7 @@ const PRODUKTI = [
     sliki: ["sliki/zarja1.jpg", "sliki/zarja2.jpg", "sliki/zarja3.jpg"],
     ocenka: { vrednost: 5, sostojba: 4, retkost: 5 },
     dodadeno: "2026-12-21",
-    prodadeno: true,
+    prodadeno: false,
   },
 
 
