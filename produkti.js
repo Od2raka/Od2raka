@@ -194,7 +194,7 @@ const PRODUKTI = [
     ocenka: { vrednost: 5, sostojba: 5, retkost: 5 },
     dodadeno: "2026-12-21",
     nedela: true,
-    prodadeno: false,
+    prodadeno: true,
   },
 
    {
@@ -206,7 +206,7 @@ const PRODUKTI = [
     sliki: ["sliki/zarja1.jpg", "sliki/zarja2.jpg", "sliki/zarja3.jpg"],
     ocenka: { vrednost: 5, sostojba: 4, retkost: 5 },
     dodadeno: "2026-12-21",
-    prodadeno: false,
+    prodadeno: true,
   },
 
 
@@ -460,7 +460,7 @@ const PRODUKTI = [
     sliki: ["sliki/abba1.jpg", "sliki/abba2.jpg"],
    ocenka: { vrednost:4 , sostojba:5 , retkost:4  },
     dodadeno: "2026-12-26",
-    prodadeno: false,
+    prodadeno: true,
   },
 
 
@@ -498,7 +498,7 @@ const PRODUKTI = [
     sliki: ["sliki/nokaut1.jpg", "sliki/nokaut2.jpg"],
    ocenka: { vrednost:5 , sostojba:5 , retkost:5  },
     dodadeno: "2026-12-26",
-    prodadeno: false,
+    prodadeno: true,
   },
 
   {
