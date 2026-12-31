@@ -599,7 +599,7 @@ const PRODUKTI = [
   
   {
    ime: "Magazin – Magazin касета",
-    cena:350,
+    cena:300,
     kategorija: "Касети ",
     sostojba: "Одлична",
     opis: " Kултно издание на „Магазин“ со Љиљана Николовска како вокал. ",
@@ -611,7 +611,7 @@ const PRODUKTI = [
   
   {
    ime: "Magazin – Kokolo касета",
-    cena:350,
+    cena:300,
     kategorija: "Касети ",
     sostojba: "Одлична",
     opis: "Еден од најпознатите рани албуми на хрватската поп-група „Магазин“, издаден во 1983 година.",
@@ -651,7 +651,7 @@ const PRODUKTI = [
     kategorija: "Плочи",
     sostojba: "Многу добра",
     opis: "Извонредно ретро издание со музика од легендарната југословенска летна турнеја и фестивал „Песма лета '67“. \n Содржи фантастична илустрирана обвивка во стилот на 60-тите години со портрети на тогашните најголеми естрадни ѕвезди.",
-    sliki: ["sliki/pesmaletaa1.jpg", "sliki/pesmaleta2.jpg"],
+    sliki: ["sliki/pesmaleta1.jpg", "sliki/pesmaleta2.jpg"],
     ocenka: { vrednost: 5, sostojba: 4, retkost: 5 },
     zvuk: "zvuk/pesmaleta.mp3",
     pesna: "Ako si posla spat",
