@@ -687,7 +687,7 @@ const PRODUKTI = [
     pesna: "Ne spavaj mala moja muzika dok svira",
     dodadeno: "2026-12-31",
     nedela: false,
-    prodadeno: false,
+    prodadeno: true,
   },
   
   {
@@ -702,7 +702,7 @@ const PRODUKTI = [
     pesna: "Another one bites the dust",
     dodadeno: "2026-12-31",
     nedela: false,
-    prodadeno: false,
+    prodadeno: true,
   },
 
   {
@@ -714,7 +714,7 @@ const PRODUKTI = [
     sliki: ["sliki/orientekspres1.jpg", "sliki/orientekspres2.jpg"],
     ocenka: { vrednost: 5, sostojba: 5, retkost: 4 },
     dodadeno: "2026-12-31",
-    prodadeno: false,
+    prodadeno: true,
   },
 
   {
