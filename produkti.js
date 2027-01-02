@@ -109,7 +109,7 @@ const PRODUKTI = [
     sliki: ["sliki/senki1.jpg"],
     ocenka: { vrednost: 5, sostojba: 5, retkost: 5 },
     dodadeno: "2026-11-28",
-    prodadeno: false,
+    prodadeno: true,
   },
 
   {
@@ -510,7 +510,7 @@ const PRODUKTI = [
     sliki: ["sliki/magija1.jpg", "sliki/magija2.jpg"],
    ocenka: { vrednost:4 , sostojba:5 , retkost:5 },
     dodadeno: "2026-12-26",
-    prodadeno: false,
+    prodadeno: true,
   },
 
 
@@ -726,7 +726,7 @@ const PRODUKTI = [
     sliki: ["sliki/nadnoto1.jpg", "sliki/nadnoto2.jpg"],
     ocenka: { vrednost: 4, sostojba: 4, retkost: 4 },
     dodadeno: "2026-12-31",
-    prodadeno: false,
+    prodadeno: true,
   },
   
   
